@@ -18,7 +18,8 @@ Supported PS4 Firmware​
 
 This table indicates firmware versions for which the current version of this repository provides a functional and tested exploit chain.
 
-<img width="508" height="414" alt="Supported by this Repository" src="https://github.com/user-attachments/assets/788ba0e6-a093-4036-8ea2-e58e0299f7e5" />
+<img width="493" height="481" alt="Supported by this Repository" src="https://github.com/user-attachments/assets/e65b27ff-f4f0-4406-83d6-dcb51c909d02" />
+
 
 
 https://youtu.be/-trfe6O2AJQ
@@ -78,7 +79,8 @@ Special thanks to the original creator for their work on this project.
 
 🐱 WEB KITTY BIN MAKER for ESP32-S3
 
-<img width="493" height="481" alt="Supported by this Repository" src="https://github.com/user-attachments/assets/17b13ca3-196c-4067-9372-00d667c098d4" />
+<img width="2557" height="1397" alt="Dashboard" src="https://github.com/user-attachments/assets/8e6524c9-3061-43cf-aa42-d7f66f4de9a3" />
+
 
 
 🛠 For Advanced Users
