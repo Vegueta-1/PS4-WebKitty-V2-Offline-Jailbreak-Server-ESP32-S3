@@ -78,7 +78,8 @@ Special thanks to the original creator for their work on this project.
 
 🐱 WEB KITTY BIN MAKER for ESP32-S3
 
-<img width="2557" height="1402" alt="Dashboard" src="https://github.com/user-attachments/assets/817eb9af-ad92-4278-a0c7-fce306563af3" />
+<img width="493" height="481" alt="Supported by this Repository" src="https://github.com/user-attachments/assets/17b13ca3-196c-4067-9372-00d667c098d4" />
+
 
 🛠 For Advanced Users
 
