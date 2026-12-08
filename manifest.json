@@ -7,7 +7,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "WebKitty Server PS4-6.xx-14.02.bin",
+          "path": "WebKitty Server PS4-4.xx-14.02.bin",
           "offset": 0
         }
       ]
