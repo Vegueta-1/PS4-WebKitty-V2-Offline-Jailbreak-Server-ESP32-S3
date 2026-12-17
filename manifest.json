@@ -1,16 +1,1 @@
-{
-  "name": "WebKitty ESP32-S3 MON16R8",
-  "version": "1.0",
-  "new_install_prompt_erase": false,
-  "builds": [
-    {
-      "chipFamily": "ESP32-S3",
-      "parts": [
-        {
-          "path": "WebKitty Server – Completely Offline AP Mode Only.bin",
-          "offset": 0
-        }
-      ]
-    }
-  ]
-}
+{"builds":[{"chipFamily":"ESP32-S3","parts":[{"offset":0,"path":"WebKitty%20Server%20%E2%80%93%20STA%20%26%20AP%20Modes.bin"}]}],"name":"WebKitty ESP32-S3 N16R8 — STA + AP Modes","new_install_prompt_erase":false,"version":"1.0"}

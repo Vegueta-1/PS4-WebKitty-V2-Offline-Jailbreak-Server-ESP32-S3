@@ -243,10 +243,25 @@ li{
     <p>
         Connect your ESP32-S3 board via USB and flash
         the latest PS4 WebKitty V2 firmware.
+        Choose your version:
+    </p>
+    <p style="margin-top:14px;">
+        <strong style="color:white;">⭐ STA + AP Mode (NEW)</strong><br>
+        Connects to your home Wi-Fi, with automatic
+        fallback to AP Mode if the connection fails.
     </p>
     <esp-web-install-button manifest="./manifest.json">
         <button slot="activate" class="flash-btn">
-            ⚡ Flash WebKitty V2 Firmware
+            ⚡ Flash STA + AP Mode
+        </button>
+    </esp-web-install-button>
+    <p style="margin-top:18px;">
+        <strong style="color:white;">Completely Offline — AP Mode Only</strong><br>
+        Dedicated access point, no home Wi-Fi needed.
+    </p>
+    <esp-web-install-button manifest="./manifest-ap.json">
+        <button slot="activate" class="flash-btn">
+            ⚡ Flash AP Mode Only
         </button>
     </esp-web-install-button>
     <p style="margin-top:14px;">
@@ -260,6 +275,9 @@ li{
     </div>
     <ul>
         <li>Offline PS4 jailbreak server</li>
+        <li>⭐ NEW: STA Mode — connect to your home Wi-Fi</li>
+        <li>Automatic AP Mode fallback if Wi-Fi fails</li>
+        <li>Web Wi-Fi setup at 192.168.1.1/setup</li>
         <li>Portable self-hosted exploit platform</li>
         <li>GoldHEN payload support</li>
         <li>No internet connection required</li>
@@ -300,7 +318,7 @@ li{
             Use Wi‑Fi → Custom
         </li>
         <li>
-            Connect to <strong>Exploit‑PS4</strong>
+            Connect to <strong>ESP32-S3 Exploit-PS4</strong>
         </li>
         <li>
             Password: <strong>password</strong>
@@ -319,6 +337,47 @@ li{
             User Guide
         </li>
     </ol>
+</section>
+<section class="card full">
+    <div class="section-title">
+        ⭐ STA Mode Setup (Home Wi-Fi)
+    </div>
+    <ol>
+        <li>Flash the <strong>STA + AP Mode</strong> firmware above.</li>
+        <li>
+            On your phone or computer, connect to
+            <strong>ESP32-S3 Exploit-PS4</strong>
+            (password: <strong>password</strong>).
+        </li>
+        <li>
+            Open <strong>http://192.168.1.1/setup</strong>,
+            scan, pick your home Wi-Fi, enter its password,
+            and click <strong>Save and Reboot</strong>.
+        </li>
+        <li>
+            Find the ESP32-S3 IP address in your router's
+            device list (device name: <strong>WebKitty</strong>),
+            or in the Serial Monitor at 115200 baud
+            ("STA: connected").
+        </li>
+        <li>
+            On the PS4, connect to your home Wi-Fi
+            (Custom setup) and set DNS to Manual:
+            Primary = your ESP32-S3 IP,
+            Secondary = <strong>62.210.38.177</strong>
+            (PS4 Update Blocker).
+        </li>
+        <li>
+            Open Settings → User's Guide / Helpful Info →
+            User Guide. WebKitty loads from your ESP32-S3.
+        </li>
+    </ol>
+    <p style="margin-top:14px;">
+        If the home Wi-Fi connection fails, WebKitty returns
+        to AP Mode automatically after about 15 seconds.
+        To force AP Mode: hold the BOOT button while
+        reconnecting power.
+    </p>
 </section>
 <section class="card full">
     <div class="section-title">
