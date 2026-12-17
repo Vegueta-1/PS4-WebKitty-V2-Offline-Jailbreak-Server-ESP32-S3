@@ -80,7 +80,11 @@ The Image Bin Maker (`WebKittyServerESP32S3.exe`) automates the full build and f
 - Flashes the ESP32-S3
 - Includes BIN validation tools and SHA-256 verification
 
-**Download:** [WebKittyServerESP32S3.exe (MEGA)](https://mega.nz/file/SgIygKRY#yy-O7-RrJrXM7nD_DMfyPW3wBRm64E-Sh6-yFR1Novc)
+**Download:** I have removed the download link for now while I complete some updates and fix a few unexpected bugs that showed up when running the tool on a different PC environment.
+
+Please be patient while I finish these improvements. For now, I recommend using the Web Flasher until the new version is released.
+
+Thanks for your understanding and support. I want to make sure the tool is as stable and bug-free as possible before I put it back online.
 
 **SHA-256:**
 ```
@@ -245,4 +249,4 @@ Special thanks to the original creator for their work on this project.
 
 - **Web Flasher:** https://vegueta-1.github.io/PS4-WebKitty-V2-Offline-Jailbreak-Server-ESP32-S3/
 - **Original WebKitty:** https://github.com/ArabPixel/WebKitty
-- **Video guide:** https://youtu.be/-trfe6O2AJQ
+- **WebKitty V2 Running from an ESP32-S3 Offline Host::** https://youtu.be/-trfe6O2AJQ
