@@ -19,7 +19,7 @@ Features
 
 · Offline PS4 jailbreak server — no internet connection required
 
-· PS4 firmware support: 4.50–5.07 and 6.70–14.02
+· PS4 firmware support: 4.50–5.07 and 6.70–14.04
 
 · Auto-detection of console type and firmware version
 
