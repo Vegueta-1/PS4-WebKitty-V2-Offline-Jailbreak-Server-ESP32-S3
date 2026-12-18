@@ -36,7 +36,9 @@ WebKitty is available in two versions. Choose whichever best suits your setup:
 | **1. Completely Offline (AP Mode Only)** | Creates its own Wi-Fi access point | Standalone use, no home Wi-Fi needed |
 | **2. STA + AP Mode** ⭐ NEW | Connects to your home Wi-Fi, falls back to AP Mode automatically if the connection fails | Keeping your PS4 on your home network |
 
-**STA + AP Mode also includes:** Wi-Fi network scanner, web-based Wi-Fi configuration from your phone or computer, optional static IP, forget saved Wi-Fi credentials from the configuration page, and manual AP Mode recovery with the BOOT button.
+**STA + AP Mode also includes:** Wi-Fi network scanner, web-based Wi-Fi configuration from your phone or computer, optional static IP, forget saved Wi-Fi credentials from the configuration page, and manual AP Mode recovery with the BOOT button. 
+
+-The safest and easiest way to get your ESP32 board's IP address without checking your router is to connect the board to a computer during the initial setup and use the Serial Monitor to find its IP address. Once you've completed the setup, you can use the ESP32 board anywhere in your house.
 
 ---
 
