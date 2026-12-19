@@ -90,7 +90,32 @@ a6242b5db8378b1fbf2c204bba346ac4675de078bab8f0060b1317585eaf897f
 ```
 
 > ⚠️ Beta release. Read the included guide before reporting issues.
+> 
+WEB KITTY SERVER ESP32-S3 – IMAGE BIN MAKER v1.2.6 RELEASED!
 
+A new update is officially available!
+
+ What's Fixed and Improved?
+
+Critical Bug Fixed: Resolved an issue that could accidentally erase BIN files from your Arduino IDE folders.
+
+Fully Portable: Arduino IDE is no longer required! All necessary cores and tools are now installed inside the application's portable Workspace directory.
+
+ Your Arduino Installation Is Safe: The application no longer touches %LOCALAPPDATA%\Arduino15, keeping your existing ESP32 core installation intact.
+
+Better Performance: Optimized for faster operation, improved responsiveness, and a smoother experience.
+
+🔐 SHA-256
+a6242b5db8378b1fbf2c204bba346ac4675de078bab8f0060b1317585eaf897f
+ 
+
+❤️ Please Give Credit Where It's Due
+
+I've invested considerable time and effort into this project. If you use or share my work, I would really appreciate credit to Vegueta1.
+
+Thank you for your continued support!
+
+ Developed by Vegueta1
 ---
 
 ## **6. PS4 Setup — AP Mode (Completely Offline)**
