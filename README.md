@@ -82,40 +82,25 @@ The Image Bin Maker (`WebKittyServerESP32S3.exe`) automates the full build and f
 - Flashes the ESP32-S3
 - Includes BIN validation tools and SHA-256 verification
 
-**Download:** https://mega.nz/file/OxY21CrD#W6kRWVQacdG3fZSkXkAjY5yYEYw5fytsgwePak02_G4
+**Download — v1.2.6 RELEASED:** https://mega.nz/file/OxY21CrD#W6kRWVQacdG3fZSkXkAjY5yYEYw5fytsgwePak02_G4
 
-**SHA-256:**
+**Guide:** Read the [Image Bin Maker Guide (PDF)](WEB%20KITTY%20SERVER%20ESP32%20S3%20%E2%80%93%20IMAGE%20BIN%20MAKER%20GUIDE.pdf) before reporting issues.
+
+**SHA-256 (`WebKittyServerESP32S3.exe`):**
 ```
 a6242b5db8378b1fbf2c204bba346ac4675de078bab8f0060b1317585eaf897f
 ```
 
-> ⚠️ Beta release. Read the included guide before reporting issues.
-> 
-WEB KITTY SERVER ESP32-S3 – IMAGE BIN MAKER v1.2.6 RELEASED!
+**What's fixed and improved in v1.2.6:**
 
-A new update is officially available!
+- **Critical bug fixed:** resolved an issue that could accidentally erase BIN files from your Arduino IDE folders.
+- **Fully portable:** Arduino IDE is no longer required — all necessary cores and tools are installed inside the application's portable Workspace directory.
+- **Your Arduino installation is safe:** the application no longer touches `%LOCALAPPDATA%\Arduino15`, keeping your existing ESP32 core installation intact.
+- **Better performance:** optimized for faster operation, improved responsiveness, and a smoother experience.
 
- What's Fixed and Improved?
+❤️ **Please give credit where it's due** — considerable time and effort went into this project. If you use or share this work, credit to **Vegueta1** is appreciated. Thank you for your continued support!
 
-Critical Bug Fixed: Resolved an issue that could accidentally erase BIN files from your Arduino IDE folders.
-
-Fully Portable: Arduino IDE is no longer required! All necessary cores and tools are now installed inside the application's portable Workspace directory.
-
- Your Arduino Installation Is Safe: The application no longer touches %LOCALAPPDATA%\Arduino15, keeping your existing ESP32 core installation intact.
-
-Better Performance: Optimized for faster operation, improved responsiveness, and a smoother experience.
-
-🔐 SHA-256
-a6242b5db8378b1fbf2c204bba346ac4675de078bab8f0060b1317585eaf897f
- 
-
-❤️ Please Give Credit Where It's Due
-
-I've invested considerable time and effort into this project. If you use or share my work, I would really appreciate credit to Vegueta1.
-
-Thank you for your continued support!
-
- Developed by Vegueta1
+Developed by Vegueta1
 ---
 
 ## **6. PS4 Setup — AP Mode (Completely Offline)**
@@ -140,7 +125,7 @@ The User Guide loads the WebKitty interface from the ESP32-S3.
 
 ## **7. PS4 Setup — STA Mode (Home Wi-Fi)** ⭐ NEW
 
-Follow these steps after flashing the **STA + AP Mode** firmware.
+Follow these steps after flashing the **STA + AP Mode** firmware. Full visual walkthrough: [WebKitty STA Guide (PDF)](WebKitty%20STA%20Guide%20PDF.pdf).
 
 ### **Step 1 — First Power-On (AP Mode)**
 
@@ -162,9 +147,9 @@ On the configuration page:
 2. Select your home Wi-Fi network from the list — or type your network name (SSID) manually.
 3. Enter your Wi-Fi password. (If your network has no password, leave the field empty.)
 4. *(Optional)* Enable **Use Static IP** to set a fixed IP Address, Gateway, Subnet Mask, and DNS Server.
-5. Click **Save and Reboot**.
+5. Click **Save**. You must see the **"Saved"** page — if you see an error page instead, the credentials were not saved.
 
-Your ESP32-S3 restarts and connects to your home Wi-Fi.
+After the Saved page, your ESP32-S3 restarts and connects to your home Wi-Fi.
 
 > **Important:** If the connection fails, WebKitty automatically returns to AP Mode after approximately **15 seconds**. Reconnect to its access point and correct your Wi-Fi settings.
 
@@ -183,7 +168,7 @@ Once WebKitty is on your home Wi-Fi, you need its IP address. Pick either way:
 
 1. Open your router's administration page.
 2. Go to the connected devices / DHCP client list.
-3. Look for a device named **WebKitty** and note its IP address.
+3. Look for a device named **`esp32s3-xxxxxx`** on the **2.4 GHz** band and note its IP address.
 
 ### **Step 4 — Configure Your PS4**
 
@@ -247,6 +232,8 @@ The ESP32-S3 starts in AP Mode.
 3. Reconnect to the WebKitty access point (`ESP32-S3 Exploit-PS4` / `password`).
 4. Open **http://192.168.1.1/setup** and reconfigure your Wi-Fi settings.
 
+For step-by-step STA troubleshooting, see the [WebKitty STA Guide (PDF)](WebKitty%20STA%20Guide%20PDF.pdf).
+
 > Note: Scanning for Wi-Fi networks may temporarily interrupt the ESP32-S3 access point for a few seconds.
 
 ---
@@ -272,4 +259,6 @@ Special thanks to the original creator for their work on this project.
 
 - **Web Flasher:** https://vegueta-1.github.io/PS4-WebKitty-V2-Offline-Jailbreak-Server-ESP32-S3/
 - **Original WebKitty:** https://github.com/ArabPixel/WebKitty
-- **WebKitty V2 Running from an ESP32-S3 Offline Host::** https://youtu.be/-trfe6O2AJQ
+- **Image Bin Maker download (v1.2.6):** https://mega.nz/file/OxY21CrD#W6kRWVQacdG3fZSkXkAjY5yYEYw5fytsgwePak02_G4
+- **Guides:** [Image Bin Maker Guide (PDF)](WEB%20KITTY%20SERVER%20ESP32%20S3%20%E2%80%93%20IMAGE%20BIN%20MAKER%20GUIDE.pdf) · [WebKitty STA Guide (PDF)](WebKitty%20STA%20Guide%20PDF.pdf)
+- **WebKitty V2 Running from an ESP32-S3 Offline Host:** https://youtu.be/-trfe6O2AJQ
