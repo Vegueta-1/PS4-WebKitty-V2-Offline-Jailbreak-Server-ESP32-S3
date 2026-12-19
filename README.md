@@ -82,15 +82,11 @@ The Image Bin Maker (`WebKittyServerESP32S3.exe`) automates the full build and f
 - Flashes the ESP32-S3
 - Includes BIN validation tools and SHA-256 verification
 
-**Download:** I have removed the download link for now while I complete some updates and fix a few unexpected bugs that showed up when running the tool on a different PC environment.
-
-Please be patient while I finish these improvements. For now, I recommend using the Web Flasher until the new version is released.
-
-Thanks for your understanding and support. I want to make sure the tool is as stable and bug-free as possible before I put it back online.
+**Download:** https://mega.nz/file/OxY21CrD#W6kRWVQacdG3fZSkXkAjY5yYEYw5fytsgwePak02_G4
 
 **SHA-256:**
 ```
-dfac47a2db7a0b170e3b50a86b25a8810e7b96c144815e2588712516e2d113a5
+a6242b5db8378b1fbf2c204bba346ac4675de078bab8f0060b1317585eaf897f
 ```
 
 > ⚠️ Beta release. Read the included guide before reporting issues.
