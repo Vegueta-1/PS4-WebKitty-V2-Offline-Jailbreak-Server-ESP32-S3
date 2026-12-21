@@ -287,7 +287,8 @@ li{
         <li>Offline PS4 jailbreak server</li>
         <li>⭐ NEW: STA Mode — connect to your home Wi-Fi</li>
         <li>Automatic AP Mode fallback if Wi-Fi fails</li>
-        <li>Web Wi-Fi setup at 192.168.1.1/setup</li>
+        <li>New STA setup page at 192.168.1.1/setup — shows the ESP32-S3 IP on the page, signal bars, test-before-save</li>
+        <li>Faster file serving (RAM file index + 16 KB chunks)</li>
         <li>Portable self-hosted exploit platform</li>
         <li>GoldHEN payload support</li>
         <li>No internet connection required</li>
@@ -367,14 +368,16 @@ li{
         </li>
         <li>
             Open <strong>http://192.168.1.1/setup</strong>,
-            scan, pick your home Wi-Fi, enter its password,
-            and click <strong>Save and Reboot</strong>.
+            tap your home Wi-Fi network (signal bars show strength),
+            enter its password, and click
+            <strong>Test / Save / Connect</strong>.
+            The page tests the connection before saving.
         </li>
         <li>
-            Find the ESP32-S3 IP address in your router's
-            device list (device name: <strong>WebKitty</strong>),
-            or in the Serial Monitor at 115200 baud
-            ("STA: connected").
+            The setup page shows the ESP32-S3 IP address on the
+            page — no Serial Monitor or router hunting.
+            (In your router's device list it shows up as
+            <strong>ESP32-S3_XXXXX</strong>.)
         </li>
         <li>
             On the PS4, connect to your home Wi-Fi
@@ -393,6 +396,10 @@ li{
         to AP Mode automatically after about 15 seconds.
         To force AP Mode: hold the BOOT button while
         reconnecting power.
+    </p>
+    <p style="margin-top:14px;">
+        Full visual walkthrough:
+        <a href="https://github.com/Vegueta-1/PS4-WebKitty-V2-Offline-Jailbreak-Server-ESP32-S3/blob/main/WebKitty_STA_Setup_Guide.pdf">WebKitty STA Setup Guide (PDF)</a>
     </p>
 </section>
 <section class="card full">

@@ -38,7 +38,7 @@ WebKitty is available in two versions. Choose whichever best suits your setup:
 
 **STA + AP Mode also includes:** Wi-Fi network scanner, web-based Wi-Fi configuration from your phone or computer, optional static IP, forget saved Wi-Fi credentials from the configuration page, and manual AP Mode recovery with the BOOT button. 
 
--The safest and easiest way to get your ESP32 board's IP address without checking your router is to connect the board to a computer during the initial setup and use the Serial Monitor to find its IP address. Once you've completed the setup, you can use the ESP32 board anywhere in your house.
+-The new STA setup page shows the ESP32-S3 IP address on the page. Tap your Wi-Fi network, enter the password, then Test/Save/Connect. No Serial Monitor or router hunting. Use the ESP32-S3 IP as the PS4 Primary DNS. See the [WebKitty STA Setup Guide (PDF)](WebKitty_STA_Setup_Guide.pdf).
 
 ---
 
@@ -125,7 +125,7 @@ The User Guide loads the WebKitty interface from the ESP32-S3.
 
 ## **7. PS4 Setup — STA Mode (Home Wi-Fi)** ⭐ NEW
 
-Follow these steps after flashing the **STA + AP Mode** firmware. Full visual walkthrough: [WebKitty STA Guide (PDF)](WebKitty%20STA%20Guide%20PDF.pdf).
+Follow these steps after flashing the **STA + AP Mode** firmware. Full visual walkthrough: [WebKitty STA Setup Guide (PDF)](WebKitty_STA_Setup_Guide.pdf).
 
 ### **Step 1 — First Power-On (AP Mode)**
 
@@ -137,38 +137,24 @@ The first time you power on the ESP32-S3, it starts in Access Point (AP) Mode be
    - **Password:** `password`
 3. Open your web browser and go to: **http://192.168.1.1/setup**
 
-This opens the WebKitty Wi-Fi configuration page.
+This opens the new STA setup page, which also shows the ESP32-S3 IP address and device status.
 
 ### **Step 2 — Connect WebKitty to Your Home Wi-Fi**
 
 On the configuration page:
 
-1. Click **Scan Wi-Fi** to search for available networks.
-2. Select your home Wi-Fi network from the list — or type your network name (SSID) manually.
-3. Enter your Wi-Fi password. (If your network has no password, leave the field empty.)
-4. *(Optional)* Enable **Use Static IP** to set a fixed IP Address, Gateway, Subnet Mask, and DNS Server.
-5. Click **Save**. You must see the **"Saved"** page — if you see an error page instead, the credentials were not saved.
+1. Tap your home Wi-Fi network in the list (signal bars show strength) — or type your network name (SSID) manually.
+2. Enter your Wi-Fi password. (If your network has no password, leave the field empty.)
+3. *(Optional)* Open **Advanced** to set a static IP Address, Gateway, Subnet Mask, and DNS Server.
+4. Click **Test / Save / Connect**. The page tests the connection before saving — if the test fails, nothing is saved and you can fix the password and try again.
 
-After the Saved page, your ESP32-S3 restarts and connects to your home Wi-Fi.
+After a successful test, your ESP32-S3 saves the settings, restarts, and connects to your home Wi-Fi. The setup page shows the ESP32-S3 IP address and device status — no Serial Monitor or router hunting.
 
 > **Important:** If the connection fails, WebKitty automatically returns to AP Mode after approximately **15 seconds**. Reconnect to its access point and correct your Wi-Fi settings.
 
-### **Step 3 — Find Your ESP32-S3 IP Address**
+### **Step 3 — Your ESP32-S3 IP Address**
 
-Once WebKitty is on your home Wi-Fi, you need its IP address. Pick either way:
-
-**Option A — Arduino Serial Monitor**
-
-1. Connect the ESP32-S3 to your computer.
-2. Open the Arduino IDE Serial Monitor.
-3. Set the baud rate to **115200**.
-4. Look for the message `STA: connected` — the assigned IP address is shown with it.
-
-**Option B — Router Configuration Page**
-
-1. Open your router's administration page.
-2. Go to the connected devices / DHCP client list.
-3. Look for a device named **`esp32s3-xxxxxx`** on the **2.4 GHz** band and note its IP address.
+The setup page shows the ESP32-S3 IP address on the page (Device status card and the test-passed message). That is the IP you use as the PS4 Primary DNS in Step 4. In your router's device list, the ESP32-S3 shows up as **ESP32-S3_XXXXX**.
 
 ### **Step 4 — Configure Your PS4**
 
@@ -232,7 +218,7 @@ The ESP32-S3 starts in AP Mode.
 3. Reconnect to the WebKitty access point (`ESP32-S3 Exploit-PS4` / `password`).
 4. Open **http://192.168.1.1/setup** and reconfigure your Wi-Fi settings.
 
-For step-by-step STA troubleshooting, see the [WebKitty STA Guide (PDF)](WebKitty%20STA%20Guide%20PDF.pdf).
+For step-by-step STA troubleshooting, see the [WebKitty STA Setup Guide (PDF)](WebKitty_STA_Setup_Guide.pdf).
 
 > Note: Scanning for Wi-Fi networks may temporarily interrupt the ESP32-S3 access point for a few seconds.
 
@@ -260,5 +246,5 @@ Special thanks to the original creator for their work on this project.
 - **Web Flasher:** https://vegueta-1.github.io/PS4-WebKitty-V2-Offline-Jailbreak-Server-ESP32-S3/
 - **Original WebKitty:** https://github.com/ArabPixel/WebKitty
 - **Image Bin Maker download (v1.2.6):** https://mega.nz/file/OxY21CrD#W6kRWVQacdG3fZSkXkAjY5yYEYw5fytsgwePak02_G4
-- **Guides:** [Image Bin Maker Guide (PDF)](WEB%20KITTY%20SERVER%20ESP32%20S3%20%E2%80%93%20IMAGE%20BIN%20MAKER%20GUIDE.pdf) · [WebKitty STA Guide (PDF)](WebKitty%20STA%20Guide%20PDF.pdf)
+- **Guides:** [Image Bin Maker Guide (PDF)](WEB%20KITTY%20SERVER%20ESP32%20S3%20%E2%80%93%20IMAGE%20BIN%20MAKER%20GUIDE.pdf) · [WebKitty STA Setup Guide (PDF)](WebKitty_STA_Setup_Guide.pdf)
 - **WebKitty V2 Running from an ESP32-S3 Offline Host:** https://youtu.be/-trfe6O2AJQ
