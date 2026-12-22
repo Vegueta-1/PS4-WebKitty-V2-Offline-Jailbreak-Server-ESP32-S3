@@ -40,6 +40,60 @@ WebKitty is available in two versions. Choose whichever best suits your setup:
 
 -The new STA setup page shows the ESP32-S3 IP address on the page. Tap your Wi-Fi network, enter the password, then Test/Save/Connect. No Serial Monitor or router hunting. Use the ESP32-S3 IP as the PS4 Primary DNS. See the [WebKitty STA Setup Guide (PDF)](WebKitty_STA_Setup_Guide.pdf).
 
+NEW: PS4 WebKitty V2 – ESP32-C3 (4 MB Flash)​
+Offline Jailbreak Server | STA Mode + AP Mode Edition
+
+Good news! I've successfully ported WebKitty V2 to the ESP32-C3 with only 4 MB of flash memory!
+
+The firmware is fully functional, and I've already successfully tested it on my PS4 running firmware 9.60 using an ESP32-C3 Super Mini.
+
+Features​
+Fully offline WebKitty V2 host
+Wi-Fi STA Mode + AP Mode
+PS4 firmware auto-detection
+Supported jailbreak chains preserved
+GoldHEN v2.4b19.2 included
+No PSRAM required
+No additional hardware required
+⚠️ Important: 4 MB Storage Limitations​
+Unlike my ESP32-S3 version, which includes the full WebKitty payload collection, this ESP32-C3 edition is a cut-down version optimized for its limited 4 MB of flash memory.
+
+The following optional payloads have been removed:
+
+nexHEN: 1.73 MB
+Older GoldHEN versions: Approximately 1.5 MB combined
+ps4debug-ng v1.3.4: 3.18 MB
+DB Rebuilder v0.2: 654 KB
+GoldHEN v2.4b19.2 is included.
+
+My priority was to preserve the supported jailbreak chains and essential functionality rather than sacrifice compatibility to fit additional optional payloads.
+
+Compatible ESP32-C3 Boards​
+Tested and confirmed working:
+
+ESP32-C3 Super Mini (4 MB Flash)
+Expected to work:
+
+Other ESP32-C3 boards with at least 4 MB flash
+The firmware doesn't require PSRAM or additional hardware.
+
+However, other ESP32-C3 board models have not yet been tested.
+
+Installation Guide​
+The setup procedure is the same as my current ESP32-S3 STA Mode edition.
+
+You can follow the existing WebKitty_STA_Setup_Guide attached to this thread.
+
+Web Flasher​
+I'll make the ESP32-C3 test image available through my web flasher so you can flash it directly from your browser.
+
+Current Status: Working test build, still undergoing additional testing and polishing.
+
+If you try it, please let me know which ESP32-C3 board you're using, your PS4 firmware version, and whether everything works correctly.
+
+Thanks for helping test the project!
+
+
 ---
 
 ## **3. Hardware Requirements**
