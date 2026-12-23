@@ -1,6 +1,6 @@
 <img width="1536" height="460" alt="Designer" src="https://github.com/user-attachments/assets/f751259a-0f2b-4e09-819f-bd6064847c2d" />
 
-# PS4 WebKitty V2 — Offline Jailbreak Server for ESP32-S3
+# PS4 WebKitty V2 — Offline Jailbreak Server for ESP32-S3 And C3
 
 **Ported by Vegueta1 · Based on ArabPixel/WebKitty**
 
