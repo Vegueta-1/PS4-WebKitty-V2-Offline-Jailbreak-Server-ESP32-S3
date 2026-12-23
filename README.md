@@ -78,7 +78,7 @@ ps4debug-ng v1.3.4: 3.18 MB
 
 DB Rebuilder v0.2: 654 KB
 
-GoldHEN v2.4b19.2 is included.
+GoldHEN v2.4b19.3 is included.
 
 My priority was to preserve the supported jailbreak chains and essential functionality rather than sacrifice compatibility to fit additional optional payloads.
 
