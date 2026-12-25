@@ -299,7 +299,7 @@ For step-by-step STA troubleshooting, see the [WebKitty STA Setup Guide (PDF)](W
 
 ## **10. Supported PS4 Firmware**
 
-Current support: **4.50–5.07** and **6.70–14.04**. The table in the repository indicates which firmware versions have a tested and functional exploit chain.
+Current support: **4.50–5.07** and **6.70–14.05**. The table in the repository indicates which firmware versions have a tested and functional exploit chain.
 
 ---
 
