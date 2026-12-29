@@ -15,7 +15,7 @@ Special thanks to the original creator for their work on this project.
 ## **1. Features**
 
 - Offline PS4 jailbreak server — no internet connection required
-- PS4 firmware support: **4.50–5.07** and **6.70–14.04**
+- PS4 firmware support: **4.50–5.07** and **6.70–14.05**
 - Auto-detection of console type and firmware version
 - Multiple WebKit exploits: PSFree, Bad Hoist, CSSFontFace, slopkit
 - Kernel exploits: Lapse, Netctrl, Sleirsgoevy's 6.7x
