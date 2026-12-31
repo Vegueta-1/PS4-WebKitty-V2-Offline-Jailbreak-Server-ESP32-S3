@@ -81,11 +81,17 @@ The setup process is identical to the existing WebKitty_STA_Setup_Guide.
 
 
 Hardware Compatibility
+
 The following requirements apply to my current firmware builds.
+
 Platform	Flash	PSRAM Required	Compatible Hardware
+
 ESP32-C3	4 MB+	No	ESP32-C3 Super Mini, Seeed Studio XIAO ESP32-C3, and other compatible boards
+
 Original ESP32	4 MB+	No	ESP32-D0WD-V3 and other compatible boards
+
 ESP32-S2	4 MB+	Yes	ESP32-S2FNR2 and other compatible PSRAM-equipped boards
+
 ESP32-S3	16 MB+	Yes	ESP32-S3-WROOM-1 N16R8 and other compatible boards
 
 Important notes:
