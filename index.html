@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PS4 WebKitty V2 Offline Jailbreak Server</title>
+<script
+type="module"
+src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
+</script>
+<style>
+:root{
+    --bg:#050814;
+    --card:#10182b;
+    --accent:#4cc9ff;
+    --accent2:#4361ee;
+    --gold:#ffd86b;
+    --text:#edf4ff;
+    --muted:#9db0d6;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+    background:
+    radial-gradient(
+        circle at top,
+        #18254a 0%,
+        #050814 50%,
+        #02030a 100%
+    );
+    color:var(--text);
+    padding:24px;
+}
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+.hero{
+    margin-bottom:20px;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.6);
+}
+.hero img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+.hero-actions{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-bottom:24px;
+}
+.btn{
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:999px;
+    transition:.2s;
+    font-weight:700;
+}
+.btn-primary{
+    background:
+    linear-gradient(
+        135deg,
+        var(--accent),
+        var(--accent2)
+    );
+    color:#041018;
+}
+.btn-secondary{
+    border:1px solid rgba(255,255,255,.15);
+    color:white;
+}
+.btn:hover{
+    transform:translateY(-2px);
+}
+.grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr;
+    gap:20px;
+}
+.card{
+    position:relative;
+    background:
+    linear-gradient(
+        180deg,
+        rgba(16,24,43,.95),
+        rgba(10,14,25,.95)
+    );
+    border-radius:18px;
+    border:
+    1px solid rgba(255,255,255,.05);
+    padding:24px;
+    overflow:hidden;
+    backdrop-filter:blur(18px);
+}
+.card::before{
+    content:"";
+    position:absolute;
+    inset:-50%;
+    background:
+    radial-gradient(
+        circle at top left,
+        rgba(76,201,255,.12),
+        transparent 45%
+    );
+    pointer-events:none;
+}
+.card>*{
+    position:relative;
+    z-index:1;
+}
+.section-title{
+    margin-bottom:14px;
+    text-transform:uppercase;
+    letter-spacing:.15em;
+    color:var(--muted);
+    font-size:.85rem;
+}
+.warning{
+    background:#2d1116;
+    border:1px solid #ff4d6a;
+    color:#ffd8df;
+    border-radius:12px;
+    padding:14px;
+    margin-bottom:16px;
+}
+.flash-btn{
+    all:unset;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 22px;
+    margin-top:18px;
+    border-radius:999px;
+    cursor:pointer;
+    font-weight:700;
+    background:
+    linear-gradient(
+        135deg,
+        #4cc9ff,
+        #4361ee
+    );
+    color:#041018;
+    box-shadow:
+    0 12px 30px rgba(76,201,255,.4);
+}
+.flash-btn:hover{
+    transform:translateY(-2px);
+}
+.flash-btn-c3{
+    background:
+    linear-gradient(
+        135deg,
+        #00e5ff,
+        #ff2fd6
+    );
+    box-shadow:
+    0 12px 30px rgba(0,229,255,.35);
+}
+p{
+    line-height:1.7;
+    color:var(--muted);
+}
+ul,ol{
+    padding-left:22px;
+    margin-top:10px;
+}
+li{
+    margin-bottom:10px;
+    line-height:1.6;
+    color:var(--muted);
+}
+.board-grid{
+    display:grid;
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px,1fr)
+        );
+    gap:15px;
+}
+.board{
+    background:#11192e;
+    border:1px solid rgba(76,201,255,.15);
+    border-radius:14px;
+    padding:18px;
+}
+.board strong{
+    color:white;
+}
+.full{
+    margin-top:20px;
+}
+.footer-credit{
+    text-align:center;
+    margin-top:35px;
+    opacity:.9;
+}
+.footer-credit span{
+    color:var(--gold);
+    font-weight:700;
+}
+.c3-info{
+    background:rgba(0,229,255,.08);
+    border:1px solid rgba(0,229,255,.25);
+    border-radius:12px;
+    padding:14px 16px;
+    margin-top:14px;
+    font-size:0.92rem;
+    line-height:1.65;
+    color:var(--muted);
+}
+.c3-info strong{
+    color:#eaf2ff;
+}
+@media (max-width:850px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+    .hero-actions{
+        justify-content:center;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="hero">
+    <img
+    src="webkitty-banner-v2.jpeg"
+    alt="PS4 WebKitty V2 Banner">
+</header>
+
+<div class="grid">
+<section class="card">
+    <div class="section-title">
+        Firmware Installation
+    </div>
+    <div class="warning">
+        <strong>⚠ Hardware Requirements</strong><br><br>
+        <strong>Primary Support (ESP32-S3 Full Edition):</strong><br>
+        ✅ ESP32-S3 DevKitC-1 N16R8<br>
+        ✅ Waveshare ESP32-S3 N16R8<br>
+        ✅ WeAct Studio ESP32-S3 N16R8<br>
+        ✅ LilyGO T-Display S3 (16MB Flash / 8MB PSRAM)<br>
+        Requires ESP32-S3 hardware with 16MB Flash and 8MB PSRAM.<br><br>
+        <strong>Also available (4 MB cut-down builds, STA + AP):</strong><br>
+        ✅ ESP32-C3 · ESP32-S2 · Original ESP32 — see buttons below.
+    </div>
+    <div class="warning">
+        <strong>⚠ Jailbreak Failures</strong><br>
+        If jailbreak fails, it is not automatically ESP32 fault.
+        ESP32 only serves WebKitty files to PS4. Exploit runs inside
+        PS4 browser and can fail/freeze from race/memory, even when
+        files delivered correctly. Try different exploit chain in
+        Settings for your firmware, Barebone mode, restart console
+        after memory error.
+    </div>
+    <p>
+        Connect your board via USB and flash
+        the latest PS4 WebKitty V2 firmware.
+        Choose your version:
+    </p>
+
+    <p style="margin-top:14px;">
+        <strong style="color:white;">⭐ STA + AP Mode (ESP32-S3)</strong><br>
+        Connects to your home Wi-Fi, with automatic
+        fallback to AP Mode if the connection fails.
+    </p>
+    <esp-web-install-button manifest="./manifest.json">
+        <button slot="activate" class="flash-btn">
+            ⚡ Flash STA + AP Mode (ESP32-S3)
+        </button>
+    </esp-web-install-button>
+
+    <p style="margin-top:18px;">
+        <strong style="color:white;">Completely Offline — AP Mode Only (ESP32-S3)</strong><br>
+        Dedicated access point, no home Wi-Fi needed.
+    </p>
+    <esp-web-install-button manifest="./manifest-ap.json">
+        <button slot="activate" class="flash-btn">
+            ⚡ Flash AP Mode Only (ESP32-S3)
+        </button>
+    </esp-web-install-button>
+
+    <!-- ===== NEW ESP32-C3 SECTION ===== -->
+    <p style="margin-top:22px;">
+        <strong style="color:#00e5ff;">WebKitty V2 for ESP32-C3 (4 MB Flash)</strong><br>
+        STA Mode + AP Mode — same workflow as the S3 version.
+    </p>
+    <esp-web-install-button manifest="./manifest-c3.json">
+        <button slot="activate" class="flash-btn flash-btn-c3">
+            ⚡ Flash WebKitty V2 ESP32-C3 (4 MB)
+        </button>
+    </esp-web-install-button>
+
+    <!-- ===== END NEW SECTION ===== -->
+
+    <!-- ===== ESP32-S2 SECTION ===== -->
+    <p style="margin-top:22px;">
+        <strong style="color:#00e5ff;">WebKitty V2 for ESP32-S2 (4 MB Flash)</strong><br>
+        STA Mode + AP Mode — cut-down build for 4 MB flash boards.
+    </p>
+    <esp-web-install-button manifest="./manifest-s2.json">
+        <button slot="activate" class="flash-btn flash-btn-c3">
+            ⚡ Flash WebKitty V2 ESP32-S2 (4 MB)
+        </button>
+    </esp-web-install-button>
+
+    <!-- ===== Original ESP32 SECTION ===== -->
+    <p style="margin-top:22px;">
+        <strong style="color:#00e5ff;">WebKitty V2 for Original ESP32 (4 MB Flash)</strong><br>
+        STA Mode + AP Mode — cut-down build for classic ESP32 boards.
+    </p>
+    <esp-web-install-button manifest="./manifest-esp32.json">
+        <button slot="activate" class="flash-btn flash-btn-c3">
+            ⚡ Flash WebKitty V2 Original ESP32 (4 MB)
+        </button>
+    </esp-web-install-button>
+
+    <div class="c3-info">
+        <strong>4 MB editions (ESP32-C3 / ESP32-S2 / Original ESP32)</strong><br>
+        These are <strong>cut-down builds</strong> due to the 4 MB storage limitation.
+        Same STA + AP workflow as the full ESP32-S3 edition.<br><br>
+        <strong>Removed optional payloads:</strong><br>
+        • nexHEN<br>
+        • Older GoldHEN versions<br>
+        • ps4debug-ng v1.3.4<br>
+        • DB Rebuilder v0.2<br><br>
+        <strong>Included:</strong> GoldHEN v2.4b19.3 and the supported jailbreak chains.<br><br>
+        Does not require PSRAM. Tested on common 4 MB boards; other boards with ≥ 4 MB flash should work.
+        Use the same <strong>WebKitty_STA_Setup_Guide</strong>.
+    </div>
+
+    <p style="margin-top:14px;">
+        Requires Google Chrome or Microsoft Edge
+        with Web Serial support.
+    </p>
+</section>
+
+<section class="card">
+    <div class="section-title">
+        Features
+    </div>
+    <ul>
+        <li>Offline PS4 jailbreak server</li>
+        <li>⭐ NEW: STA Mode — connect to your home Wi-Fi</li>
+        <li>Automatic AP Mode fallback if Wi-Fi fails</li>
+        <li>New STA setup page at 192.168.1.1/setup — shows the ESP32 IP on the page, signal bars, test-before-save</li>
+        <li>Faster file serving (RAM file index + 16 KB chunks)</li>
+        <li>Portable self-hosted exploit platform</li>
+        <li>GoldHEN payload support</li>
+        <li>No internet connection required</li>
+        <li>Fast ESP32-S3 / ESP32-S2 / ESP32-C3 / ESP32 deployment</li>
+        <li>PS4 firmware support 4.50 to 5.07 and 6.70 through 14.05</li>
+        <li>Optimized WebKitty V2 host environment</li>
+        <li>ESP32-S3 full edition (16 MB) + 4 MB cut-down builds for C3 / S2 / original ESP32</li>
+    </ul>
+</section>
+</div>
+
+<section class="card full">
+    <div class="section-title">
+        Supported Boards
+    </div>
+    <div class="board-grid">
+        <div class="board">
+            <strong>✅ LilyGO T‑Display S3</strong><br>
+            16MB Flash / 8MB PSRAM
+        </div>
+        <div class="board">
+            <strong>✅ ESP32‑S3 DevKitC‑1 N16R8</strong>
+        </div>
+        <div class="board">
+            <strong>✅ Waveshare ESP32‑S3 N16R8</strong>
+        </div>
+        <div class="board">
+            <strong>✅ WeAct Studio ESP32‑S3 N16R8</strong>
+        </div>
+        <div class="board">
+            <strong>✅ ESP32-C3 Super Mini (4 MB)</strong><br>
+            STA + AP Mode (cut-down)
+        </div>
+        <div class="board">
+            <strong>✅ Other ESP32-C3 ≥ 4 MB flash</strong><br>
+            Expected to work (untested)
+        </div>
+        <div class="board">
+            <strong>✅ ESP32-S2 (4 MB flash)</strong><br>
+            STA + AP Mode (cut-down)
+        </div>
+        <div class="board">
+            <strong>✅ Original ESP32 (4 MB flash)</strong><br>
+            STA + AP Mode (cut-down)
+        </div>
+    </div>
+</section>
+
+<section class="card full">
+    <div class="section-title">
+        PS4 Setup Guide — AP Mode Only (Completely Offline)
+    </div>
+    <p>
+        Use this guide if you flashed the <strong>AP Mode Only</strong> firmware,
+        or if you flashed <strong>STA + AP Mode</strong> and are using it before
+        home Wi-Fi setup / as the fallback. If you are using STA mode on your
+        home Wi-Fi, follow the <strong>STA Mode Setup</strong> card below instead.
+    </p>
+    <ol>
+        <li>
+            Settings → Network →
+            Set Up Internet Connection →
+            Use Wi‑Fi → Custom
+        </li>
+        <li>
+            Connect to <strong>ESP32-S3 Exploit-PS4</strong>
+            (or the C3 AP name if using the C3 build)
+        </li>
+        <li>
+            Password: <strong>password</strong>
+        </li>
+        <li>IP Address Settings → Automatic</li>
+        <li>DHCP Host Name → Do Not Specify</li>
+        <li>DNS Settings → Automatic</li>
+        <li>MTU Settings → Automatic</li>
+        <li>Proxy Server → Do Not Use</li>
+        <li>Run Test Connection</li>
+        <li>Do NOT open the Internet Browser</li>
+        <li>
+            Open:
+            Settings →
+            User's Guide / Helpful Info →
+            User Guide
+        </li>
+    </ol>
+</section>
+
+<section class="card full">
+    <div class="section-title">
+        ⭐ STA Mode Setup (Home Wi-Fi)
+    </div>
+    <ol>
+        <li>Flash the <strong>STA + AP Mode</strong> firmware above (S3 or C3).</li>
+        <li>
+            On your phone or computer, connect to
+            <strong>ESP32-S3 Exploit-PS4</strong>
+            (password: <strong>password</strong>).
+        </li>
+        <li>
+            Open <strong>http://192.168.1.1/setup</strong>,
+            tap your home Wi-Fi network (signal bars show strength),
+            enter its password, and click
+            <strong>Test / Save / Connect</strong>.
+            The page tests the connection before saving.
+        </li>
+        <li>
+            The setup page shows the ESP32 IP address on the
+            page — no Serial Monitor or router hunting.
+        </li>
+        <li>
+            On the PS4, connect to your home Wi-Fi
+            (Custom setup) and set DNS to Manual:
+            Primary = your ESP32 IP,
+            Secondary = <strong>62.210.38.177</strong>
+            (PS4 Update Blocker).
+        </li>
+        <li>
+            Open Settings → User's Guide / Helpful Info →
+            User Guide. WebKitty loads from your ESP32.
+        </li>
+    </ol>
+    <p style="margin-top:14px;">
+        If the home Wi-Fi connection fails, WebKitty returns
+        to AP Mode automatically after about 15 seconds.
+        To force AP Mode: hold the BOOT button while
+        reconnecting power.
+    </p>
+    <p style="margin-top:14px;">
+        Full visual walkthrough:
+        <a href="https://github.com/Vegueta-1/PS4-WebKitty-V2-Offline-Jailbreak-Server-ESP32-S3/blob/main/WebKitty_STA_Setup_Guide.pdf">WebKitty STA Setup Guide (PDF)</a>
+    </p>
+</section>
+
+<section class="card full">
+    <div class="section-title">
+        About This Project
+    </div>
+    <p>
+        An offline PS4 jailbreak host based on
+        ArabPixel/WebKitty, ported to the ESP32‑S3, ESP32-S2, ESP32-C3, and original ESP32 platforms for a portable and self‑contained
+        jailbreak solution.
+    </p>
+    <p style="margin-top:15px;">
+        Supports a wide range of PlayStation 4
+        firmware versions without requiring
+        an internet connection.
+    </p>
+</section>
+
+<div class="footer-credit">
+    Originally based on ArabPixel/WebKitty
+    <br>
+    Ported to <span>ESP32‑S3 / S2 / C3 / ESP32 by Vegueta1</span>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "WebKitty ESP32-S3 N16R8 — Completely Offline AP Mode Only",
+  "version": "1.1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "WebKitty%20Server%20%E2%80%93%20Completely%20Offline%20AP%20Mode%20Only_ESP32-S3_16MB.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

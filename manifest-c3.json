@@ -1,0 +1,16 @@
+{
+  "name": "WebKitty V2 for ESP32-C3 (4 MB Flash) — STA + AP Modes",
+  "version": "1.0",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "parts": [
+        {
+          "path": "WebKitty%20Server%20STA%20Mode%20And%20AP%20Mode_ESP32-C3_4MB.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

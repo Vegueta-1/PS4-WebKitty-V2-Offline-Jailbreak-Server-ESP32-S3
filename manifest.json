@@ -1,0 +1,16 @@
+{
+  "name": "WebKitty ESP32-S3 N16R8 — STA + AP Modes",
+  "version": "1.1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "WebKitty%20Server%20%E2%80%93%20STA%20%26%20AP%20Modes_ESP32-S3_16MB.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
