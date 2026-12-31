@@ -1,8 +1,7 @@
 <img width="1816" height="544" alt="webkitty-banner v2" src="https://github.com/user-attachments/assets/5fa05222-7b55-4818-9ca2-0d63d9d1da7b" />
 
 
-# PS4 WebKitty V2 — Offline Jailbreak Server for ESP32-S3 And C3
-
+# PS4 WebKitty V2 — Offline Jailbreak Server for ESP32-S3 And now available for the ESP32-C3, ESP32-S2, and original ESP32 platforms.
 **Ported by Vegueta1 · Based on ArabPixel/WebKitty**
 
 A portable PS4 jailbreak host that runs on an ESP32-S3 board. It serves the WebKitty exploit chain directly to your console — no PC and no internet connection needed after flashing.
