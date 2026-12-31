@@ -40,77 +40,59 @@ WebKitty is available in two versions. Choose whichever best suits your setup:
 
 -The new STA setup page shows the ESP32-S3 IP address on the page. Tap your Wi-Fi network, enter the password, then Test/Save/Connect. No Serial Monitor or router hunting. Use the ESP32-S3 IP as the PS4 Primary DNS. See the [WebKitty STA Setup Guide (PDF)](WebKitty_STA_Setup_Guide.pdf).
 
-NEW: PS4 WebKitty V2 – ESP32-C3 (4 MB Flash)
-​
-Offline Jailbreak Server | STA Mode + AP Mode Edition
+WebKitty V2 Offline Jailbreak Server
 
-Good news! I've successfully ported WebKitty V2 to the ESP32-C3 with only 4 MB of flash memory!
+ESP32-C3 | ESP32-S2 | Original ESP32 (4 MB Flash)
 
-The firmware is fully functional, and I've already successfully tested it on my PS4 running firmware 9.60 using an ESP32-C3 Super Mini.
+I'm happy to announce that WebKitty V2 Offline Jailbreak Server is now available for the ESP32-C3, ESP32-S2, and original ESP32 platforms!
 
-Features
-​
-Fully offline WebKitty V2 host
+These versions support STA Mode + AP Mode, just like my existing ESP32-S3 edition.
+I've successfully tested the firmware on real hardware and confirmed a successful jailbreak on my PS4 running firmware 9.60.
 
-Wi-Fi STA Mode + AP Mode
+What's Different?
 
-PS4 firmware auto-detection
+Unlike the ESP32-S3 edition, these are lightweight builds optimized for devices with 4 MB of flash storage.
+To fit everything within the available space, I've removed several optional payloads.
 
-Supported jailbreak chains preserved
+Removed optional payloads:
 
-GoldHEN v2.4b19.2 included
+    • nexHEN 
+    • Older GoldHEN versions 
+    • ps4debug-ng 
+    • DB Rebuilder 
+    • Linux payloads 
+    
+Still included:
 
-No PSRAM required
+    • GoldHEN v2.4b19.3 
+    • Supported jailbreak chains 
+    • Remaining tools and homebrew payloads 
+    
+      Note: The ESP32-S3 build remains the full version of WebKitty V2, with no payloads, tools, or features removed. The listed removals apply only to the 4 MB ESP32-C3, ESP32-S2, and original ESP32 builds.
+      
+ Network Modes
+ 
+ Access Point (AP) Mode
+ Station + Access Point (STA + AP) Mode
+The setup process is identical to the existing WebKitty_STA_Setup_Guide.
 
-No additional hardware required
 
-⚠️ Important: 4 MB Storage Limitations
-​
-Unlike my ESP32-S3 version, which includes the full WebKitty payload collection, this ESP32-C3 edition is a cut-down version optimized for its limited 4 MB of flash memory.
 
-The following optional payloads have been removed:
 
-nexHEN: 1.73 MB
 
-Older GoldHEN versions: Approximately 1.5 MB combined
+Hardware Compatibility
+The following requirements apply to my current firmware builds.
+Platform	Flash	PSRAM Required	Compatible Hardware
+ESP32-C3	4 MB+	No	ESP32-C3 Super Mini, Seeed Studio XIAO ESP32-C3, and other compatible boards
+Original ESP32	4 MB+	No	ESP32-D0WD-V3 and other compatible boards
+ESP32-S2	4 MB+	Yes	ESP32-S2FNR2 and other compatible PSRAM-equipped boards
+ESP32-S3	16 MB+	Yes	ESP32-S3-WROOM-1 N16R8 and other compatible boards
 
-ps4debug-ng v1.3.4: 3.18 MB
-
-DB Rebuilder v0.2: 654 KB
-
-GoldHEN v2.4b19.3 is included.
-
-My priority was to preserve the supported jailbreak chains and essential functionality rather than sacrifice compatibility to fit additional optional payloads.
-
-Compatible ESP32-C3 Boards​
-
-Tested and confirmed working:
-
-ESP32-C3 Super Mini (4 MB Flash)
-
-Expected to work:
-
-Other ESP32-C3 boards with at least 4 MB flash
-
-The firmware doesn't require PSRAM or additional hardware.
-
-However, other ESP32-C3 board models have not yet been tested.
-
-Installation Guide
-​
-The setup procedure is the same as my current ESP32-S3 STA Mode edition.
-
-You can follow the existing WebKitty_STA_Setup_Guide attached to this thread.
-
-Web Flasher​
-
-I'll make the ESP32-C3 test image available through my web flasher so you can flash it directly from your browser.
-
-Current Status: Working test build, still undergoing additional testing and polishing.
-
-If you try it, please let me know which ESP32-C3 board you're using, your PS4 firmware version, and whether everything works correctly.
-
-Thanks for helping test the project!
+Important notes:
+    • ESP32-S2 and ESP32-S3 currently require PSRAM enabled. 
+    • ESP32-C3 and original ESP32 builds do not require PSRAM. 
+    • Compatibility with additional boards may vary depending on their hardware configuration. 
+    • The ESP32-S3 edition retains its existing feature set.
 
 
 ---
