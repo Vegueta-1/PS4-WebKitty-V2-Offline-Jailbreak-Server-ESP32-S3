@@ -301,7 +301,7 @@ li{
     <!-- ===== NEW ESP32-C3 SECTION ===== -->
     <p style="margin-top:22px;">
         <strong style="color:#00e5ff;">WebKitty V2 for ESP32-C3 (4 MB Flash)</strong><br>
-        STA Mode + AP Mode — same workflow as the S3 version.
+       STA Mode + AP Mode — cut-down build for 4 MB flash boards.
     </p>
     <esp-web-install-button manifest="./manifest-c3.json">
         <button slot="activate" class="flash-btn flash-btn-c3">
@@ -340,10 +340,11 @@ li{
         <strong>Removed optional payloads:</strong><br>
         • nexHEN<br>
         • Older GoldHEN versions<br>
-        • ps4debug-ng v1.3.4<br>
-        • DB Rebuilder v0.2<br><br>
-        <strong>Included:</strong> GoldHEN v2.4b19.3 and the supported jailbreak chains.<br><br>
-        Does not require PSRAM. Tested on common 4 MB boards; other boards with ≥ 4 MB flash should work.
+        • ps4debug-ng<br>
+        • DB Rebuilder<br>
+        • Linux payloads<br><br>
+        <strong>Included:</strong> GoldHEN v2.4b19.3 and the supported jailbreak chains and Remaining tools and homebrew payloads.<br><br>
+        Does not require PSRAM Only ESP32-C3 and Original ESP32, ESP32-S2 require PSRAM. Tested on common 4 MB boards; other boards with ≥ 4 MB flash should work.
         Use the same <strong>WebKitty_STA_Setup_Guide</strong>.
     </div>
 
