@@ -1,4 +1,5 @@
-<img width="1536" height="460" alt="Designer" src="https://github.com/user-attachments/assets/f751259a-0f2b-4e09-819f-bd6064847c2d" />
+<img width="1816" height="544" alt="webkitty-banner v2" src="https://github.com/user-attachments/assets/5fa05222-7b55-4818-9ca2-0d63d9d1da7b" />
+
 
 # PS4 WebKitty V2 — Offline Jailbreak Server for ESP32-S3 And C3
 
